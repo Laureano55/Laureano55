@@ -1,73 +1,39 @@
-# Hi, I'm Laureano Lafaurie 👋
+## Software Developer | Backend & Mobile Development | Process Automation
 
-**Systems & Computer Engineering Student | Software Developer | Backend & Mobile Development**
+I build software that solves real-world problems, simplifies processes, and turns complex ideas into practical solutions.
 
-📍 Colombia · 🎓 Universidad del Norte · 💼 Software Development & Process Automation Intern at Promigas
+Systems & Computer Engineer from **Universidad del Norte** - GPA: **4.16/5.0**  
 
-I'm a Systems and Computer Engineering student at Universidad del Norte with a passion for building scalable software, automating processes, and solving real-world problems through technology.
+Intern at **Promigas**, working on process automation and full-stack development.  
 
-My main interests are **backend development, mobile applications, software architecture, and automation**. I enjoy designing maintainable systems, working with data, and turning complex requirements into practical solutions. Beyond software development, I'm involved in technology communities, programming education, and student leadership.
+## Tech Stack
 
-## 🚀 What I'm currently working on
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-- Automating business processes and contributing to corporate software development at **Promigas**.
-- Designing and implementing software solutions with a focus on clean, maintainable architecture.
-- Deepening my knowledge of backend engineering, microservices, and mobile development.
-- Contributing to the local developer community through **Barranquilla JUG**.
+**Focus:** Backend engineering · Microservices · Clean Architecture · Automation
 
-## 🛠️ Tech stack
+## Selected Projects
 
-| Area | Technologies & practices |
+| Project | What it does |
 | --- | --- |
-| Programming languages | Python · Java · JavaScript · TypeScript · Dart |
-| Application development | Flutter · React · Backend development |
-| Databases | PostgreSQL |
-| Development tools | Docker · Git · Microsoft 365 |
-| Software architecture | Microservices · Clean Architecture |
-| Other areas | Process automation · Web scraping · AI integration · Business process mapping |
+| [**Luvao**](https://github.com/B2Brainer/luvao) | Supermarket price comparison powered by web scraping and microservices. |
+| [**QuillaBus**](https://github.com/santiagohoyos20/QuillaBus) | Public transportation app with real-time GPS tracking and route lookup. |
+| [**OrreryModel**](https://github.com/Laureano55/OrreryModel_NasaHackaton) | Interactive solar system simulation using NASA data - 🏆 Local NASA Space Apps winner. |
+| [**SophIA**](https://github.com/Laureano55/ChatBot-HackatonIA) | Gemini-powered university assistant - 🏆 ACM AI Challenge winner. |
 
-## 💻 Featured projects
+## Beyond the Code
 
-<!-- Add links to the corresponding GitHub repositories or project pages when available. -->
+Certified Python instructor at **PyLatino**, organizing member of **Barranquilla JUG**, and recipient of the **Outstanding Student Group Leader 2025** award. 🐢
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| **Luvao** | Web platform for searching and comparing supermarket products in Barranquilla, using automated data collection. Developed as my final Systems Engineering project. | Python, JavaScript, Web Scraping, Microservices |
-| **QuillaBus** | Public transportation solution featuring GPS bus tracking and route lookup, designed using Clean Architecture and microservices. | TypeScript, React, Docker |
-| **OrreryModel** | Interactive solar system simulation based on real NASA data, modeling planetary orbits and velocities. **Local winner of the NASA Space Apps Challenge 2024.** | Scientific data, Orbital simulation |
-| **SophIA** | AI-powered university assistant using Gemini and institutional information to support academic and administrative queries. **1st place at the ACM Uninorte AI Challenge 2024.** | Generative AI, Gemini |
+🌎 Spanish (Native) · English (C2) · German (B1)
 
-## 🏆 Awards & achievements
-
-- **NASA Space Apps Challenge 2024** — Local Winner, Barranquilla.
-- **ACM Uninorte AI Challenge 2024** — 1st Place.
-- **Outstanding Student Group Leader 2025** — Vice President of Astronorte.
-- **Generación E – Excellence Scholarship** recipient.
-- **Outstanding Student** — Cumulative GPA of 4.07/5.0 at Universidad del Norte.
-
-## 🌱 Community & leadership
-
-I believe that sharing knowledge and building communities are essential parts of growing as a developer.
-
-- **Barranquilla JUG** — Organizing member, supporting developer events and community initiatives.
-- **PyLatino – Universidad de los Andes** — Certified volunteer Python instructor and mentor.
-- **ACM Uninorte** — Former Video Games Director, leading workshops, talks, tournaments, and programming marathons.
-- **Astronorte** — Former Vice President and Outreach Director, promoting astronomy and scientific education.
-- **CERUN** — Former representative of non-academic student groups at Universidad del Norte.
-
-## 🌍 Languages
-
-- **Spanish:** Native
-- **English:** C2 — Proficient
-- **German:** B1 — Intermediate
-
-## 📫 Let's connect
-
-I'm interested in collaborating on software engineering projects, contributing to developer communities, and exploring opportunities in backend development, mobile development, and automation.
-
-- **Email:** [laureanolafaurie820@gmail.com](mailto:laureanolafaurie820@gmail.com)
-<!-- Add your LinkedIn profile here if desired. -->
-
----
-
-*Always learning, building, and sharing knowledge.*
+📫 **Let's connect:** [laureanolafaurie820@gmail.com](mailto:laureanolafaurie820@gmail.com)
